@@ -1,5 +1,0 @@
-User-agent: *
-Disallow: /basket/
-Disallow: /search
-
-Sitemap: https://larchfold.example/sitemap.xml

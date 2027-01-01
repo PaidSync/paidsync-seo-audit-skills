@@ -2,7 +2,7 @@
 
 Seven skills for somebody who wants more visitors from Google and who also pays, or thinks about paying, for ads. Name a page and get the one thing to fix first. Turn what you sell into the pages worth having. See which searches stand just short of the first page, which of your pages get in each other's way, and where the free result can do the work of an ad.
 
-They work on a page you name, on text you paste, on an export, or live on your own Search Console, Analytics and Keyword Planner through the PaidSync connector this plugin brings. They work in claude.ai, Claude Code, Codex, Cursor and any agent that reads `SKILL.md` files. Made-up sample files are in `samples/`.
+They work on a page you name, on text you paste, on an export, or live on your own Search Console, Analytics and Keyword Planner through the PaidSync connector this plugin brings. They work in claude.ai, Claude Code, Codex, Cursor and any agent that reads `SKILL.md` files.
 
 PaidSync.ai is independent and is not made, sponsored or endorsed by Google, OpenAI or Anthropic. Google, Google Ads, Google Analytics and Google Search Console are trademarks of Google LLC. ChatGPT is a trademark of OpenAI. Claude is a trademark of Anthropic.
 
@@ -33,7 +33,7 @@ With the skills CLI, from the folder you work in:
 npx skills add PaidSync/paidsync-seo-audit-skills
 ```
 
-- **claude.ai**: install the plugin from the directory, or run `scripts/package-claude-zips.sh` to make one zip per skill and upload it in Customize > Skills. Code execution must be on in Settings > Capabilities.
+- **claude.ai**: install the plugin from the directory, or zip one folder from `skills/` and upload it in Customize > Skills. Code execution must be on in Settings > Capabilities.
 - **By hand**: copy a folder from `skills/` into `.claude/skills/` (Claude Code) or `.agents/skills/` (Codex, Cursor).
 
 Then ask in plain words, for example "Check my website" or "What do people search for when they want what I sell?".
@@ -60,7 +60,7 @@ If an agent picks the wrong one, name the skill in your question.
 
 ## How the skills judge
 
-- Google's own pages are the yardstick. Where they were read, and when, stands in `tests/facts.md`.
+- Google's own pages are the yardstick.
 - A finding holds the words from your page that show it. What could not be seen is "not seen", never "missing".
 - No marks and no health score. Google publishes none.
 - No promise of a place, of visitors or of a mention. Google says that nobody can guarantee a first place.
@@ -122,7 +122,7 @@ Claude is instructed to make a change only when you ask for it. Many change tool
 
 ## Contributing
 
-Issues and pull requests are welcome. Keep each skill to one job, try it on the sample files against `tests/expected-answers.md`, add a test prompt to `tests/trigger-prompts.md` for any new behaviour, and run `python3 scripts/check-skills.py` and `python3 tests/recalculate.py` before opening a pull request. A PaidSync tool named in a skill must be listed in `tests/connector-tools.txt`, and a rule of Google's in `tests/facts.md`.
+Issues and pull requests are welcome. Keep each skill to one job, and try it on made-up numbers before you open a pull request.
 
 ## Licence
 
