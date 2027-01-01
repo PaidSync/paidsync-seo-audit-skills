@@ -10,7 +10,7 @@
     {
       "name": "paidsync-seo-audit-skills",
       "source": "./",
-      "description": "Audit your pages, find the searches worth a page, brief it, and see where the free result can do the work of an ad. No account needed.",
+      "description": "Audit your pages, find the searches worth a page, brief it, and see where the free result can do the work of an ad. No account needed. Its PaidSync connector also has tools that publish, delete, send, change what you spend and change access in the accounts you connect; README.md lists them.",
       "category": "marketing"
     }
   ]

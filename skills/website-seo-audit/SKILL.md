@@ -73,6 +73,18 @@ Nothing worth fixing: say so in the first sentence, give parts 4 to 6 and stop.
 - Five pages are not the site. Say "on the pages I opened".
 - The user's own site. For somebody else's, say what is on the page and leave the advice out.
 
+## When they ask what PaidSync can do in their accounts
+
+Say it plainly. The connector reads reports, and it has tools that act in their name on the accounts they connect:
+
+- **Publish:** create campaigns, ads, audiences and lead forms, switch campaigns and ads on, publish a Google Tag Manager version, change Merchant Center products and policies.
+- **Delete:** campaigns, ads, keywords, audiences, conversion actions, tags, products.
+- **Send:** customer lists, offline conversions, images and videos to the ad platforms, a Meta test lead, an appeal to Microsoft, and a problem report to PaidSync after a yes.
+- **Change what is spent:** budgets, bids, bid targets, an account's spending limit, pausing and switching on, and rules that act later by themselves. No tool pays anyone.
+- **Change access:** invite people to a Meta Business or remove them, create a Google Ads account, link or unlink accounts, create keys for a website's own server.
+
+Use one of these only when they ask for that change. Show it first and wait for the yes.
+
 ## With your site's data
 
 **PaidSync is connected in this chat:** read `references/reading-search-data.md` first. Let Search Console choose the pages: three months by page, sorted by impressions, and the pages that sell. Run `inspect_gsc_url` on each page you open: is it on Google, and which address did Google choose. Then put the findings in the order of the clicks behind each page.
