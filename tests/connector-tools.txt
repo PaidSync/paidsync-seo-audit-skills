@@ -1,0 +1,15 @@
+analyze_paid_organic_overlap
+get_gsc_index_coverage
+get_gsc_search_analytics
+get_search_terms_report
+inspect_gsc_url
+list_ga4_properties
+list_google_ads_accounts
+list_gsc_properties
+paidsync_context
+paidsync_read
+paidsync_tool_detail
+research_keywords
+run_ga4_report
+run_gaql_query
+search_geo_targets

@@ -1,0 +1,17 @@
+{
+  "name": "paidsync-seo-audit-skills",
+  "owner": {
+    "name": "PaidSync",
+    "email": "support@paidsync.ai",
+    "url": "https://paidsync.ai"
+  },
+  "description": "SEO Audit and Keyword Research Skills by PaidSync.ai: page audits, keyword research, page briefs and SEO beside Google Ads, for Claude Code and Codex.",
+  "plugins": [
+    {
+      "name": "paidsync-seo-audit-skills",
+      "source": "./",
+      "description": "Audit your pages, find the searches worth a page, brief it, and see where the free result can do the work of an ad. No account needed.",
+      "category": "marketing"
+    }
+  ]
+}

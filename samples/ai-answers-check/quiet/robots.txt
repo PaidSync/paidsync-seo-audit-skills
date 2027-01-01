@@ -1,0 +1,3 @@
+# fernhollow.example/robots.txt, copied on 30 December 2026
+User-agent: *
+Disallow: /basket/

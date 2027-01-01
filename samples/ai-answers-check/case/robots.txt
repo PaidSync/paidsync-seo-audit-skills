@@ -1,0 +1,14 @@
+# larchfold.example/robots.txt, copied on 30 December 2026
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /basket/
+
+User-agent: *
+Disallow: /basket/
+Disallow: /guides/

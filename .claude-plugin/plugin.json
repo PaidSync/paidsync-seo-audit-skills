@@ -1,0 +1,39 @@
+{
+  "name": "paidsync-seo-audit-skills",
+  "displayName": "SEO Audit and Keyword Research Skills by PaidSync.ai",
+  "version": "1.0.0",
+  "description": "SEO audit and keyword research for your own website. Name a page and get the one thing to fix first, with a new title, description and heading to paste. Also: what people search for and which pages to make, rankings just short of page one, pages that compete, a content brief for a landing page, SEO or Google Ads for each search, and whether AI search (AEO, GEO) can read your page. No account needed. PaidSync.ai's connector (MCP) adds live numbers from Google Search Console and Keyword Planner.",
+  "author": {
+    "name": "PaidSync",
+    "email": "support@paidsync.ai",
+    "url": "https://paidsync.ai"
+  },
+  "homepage": "https://paidsync.ai/connect?utm_source=claude_directory&utm_medium=plugin&utm_campaign=paidsync-seo-audit-skills",
+  "repository": "https://github.com/PaidSync/paidsync-seo-audit-skills",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "seo-audit",
+    "keyword-research",
+    "google-search-console",
+    "aeo",
+    "geo",
+    "content-brief",
+    "landing-page",
+    "agent-skills"
+  ],
+  "privacyPolicyUrl": "https://paidsync.ai/privacy",
+  "termsOfServiceUrl": "https://paidsync.ai/terms",
+  "skills": "./skills",
+  "mcpServers": {
+    "paidsync": {
+      "type": "http",
+      "url": "https://mcp.paidsync.ai/mcp",
+      "headers": {
+        "X-PaidSync-Plugin": "seo-audit-skills"
+      }
+    }
+  },
+  "supportUrl": "https://github.com/PaidSync/paidsync-seo-audit-skills/issues",
+  "documentationUrl": "https://github.com/PaidSync/paidsync-seo-audit-skills#readme"
+}
