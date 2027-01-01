@@ -73,6 +73,7 @@ Pages named or a site opened: read titles, main headings and first lines of the 
 
 ## Rules
 
+- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, never a line that says it comes next.
 - Two pages for one search are not a penalty and not an error. Google's guides describe copies as normal.
 - Never advise deleting a page that has clicks without a redirect.
 - No promise that a merge brings more clicks.

@@ -68,6 +68,7 @@ Nothing to move: say so first, give parts 2 and 5 and stop.
 
 ## Rules
 
+- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, never a line that says it comes next.
 - Ads do not lift the free place and a pause does not lower it. Google says that money for ads has no effect on the free results.
 - Never add up free clicks times a click price and call it waste.
 - No promise of savings. A pause is a test until the count says otherwise.

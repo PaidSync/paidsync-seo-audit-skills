@@ -71,6 +71,7 @@ Doors open and nothing to improve: say so first, give parts 2, 5 and 6 and stop.
 
 ## Rules
 
+- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, never a line that says it comes next.
 - No visibility score, no promise of a mention. Google and OpenAI both say that being shown is not guaranteed.
 - One answer seen in one chat is not a measurement. Do not ask an assistant and count that.
 - "Not seen" is not "missing". A robot that is not named follows `User-agent: *`.

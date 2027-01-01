@@ -16,7 +16,7 @@ Opening pages is an ability of this chat, not of PaidSync. What comes back decid
 
 - Where code can reach the web, fetch the source and read the head with code. Many chats open only addresses the user wrote, or pages linked from those. If robots.txt or a page is refused, give the address and ask the user to open it and paste what it shows.
 - To see the source by hand: open the page in a computer's browser, right-click, "View page source", copy all.
-- Open at most five pages for one answer, slowly, like a visitor. No login, no form, no basket.
+- Open at most five pages for one answer, the user's own and other people's together, slowly, like a visitor. No login, no form, no basket. Read the numbers first: they say which pages are worth opening.
 - This chat is not Google's robot. A site can answer the two differently. For Google's view: URL Inspection in Search Console.
 
 ## Reading robots.txt

@@ -68,6 +68,7 @@ Nothing worth fixing: say so in the first sentence, give parts 4 to 6 and stop.
 
 ## Rules
 
+- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, never a line that says it comes next.
 - No marks, no points, no percentages for "SEO health". Google publishes none.
 - No promise of a place, of clicks or of a date. Google says that nobody can guarantee a first place.
 - Five pages are not the site. Say "on the pages I opened".
