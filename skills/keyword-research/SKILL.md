@@ -4,7 +4,7 @@ description: "Keyword research for your website: turns what you sell into groups
 license: MIT
 metadata:
   author: PaidSync
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Keyword research
@@ -51,7 +51,7 @@ The list is still finished and useful. Write "not measured" in the two number co
 
 ## Rules
 
-- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, never a line that says it comes next.
+- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, also after a file was saved, never a line that says it comes next.
 - Never a number of searches, a price or a difficulty that did not come from a file or a tool in this chat.
 - No forecast of visitors, no promise of a place.
 - Few good pages beat many thin ones. More than ten groups: say which wait.

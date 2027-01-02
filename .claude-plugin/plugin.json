@@ -1,7 +1,7 @@
 {
   "name": "paidsync-seo-audit-skills",
   "displayName": "SEO Audit and Keyword Research Skills by PaidSync.ai",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SEO audit and keyword research for your own website. Name a page and get the one thing to fix first, with a new title, description and heading to paste. Also: what people search for and which pages to make, rankings just short of page one, pages that compete, a content brief for a landing page, SEO or Google Ads for each search, and whether AI search (AEO, GEO) can read your page. No account needed. PaidSync.ai's connector (MCP) adds live numbers from Google Search Console and Keyword Planner.",
   "author": {
     "name": "PaidSync",

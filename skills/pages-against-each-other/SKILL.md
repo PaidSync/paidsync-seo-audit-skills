@@ -4,7 +4,7 @@ description: "Two of your own pages shown for one Google search (keyword canniba
 license: MIT
 metadata:
   author: PaidSync
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Pages against each other
@@ -73,7 +73,7 @@ Pages named or a site opened: read titles, main headings and first lines of the 
 
 ## Rules
 
-- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, never a line that says it comes next.
+- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, also after a file was saved, never a line that says it comes next.
 - Two pages for one search are not a penalty and not an error. Google's guides describe copies as normal.
 - Never advise deleting a page that has clicks without a redirect.
 - No promise that a merge brings more clicks.

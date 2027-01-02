@@ -4,7 +4,7 @@ description: "SEO audit of your own pages in plain words. Opens the pages you na
 license: MIT
 metadata:
   author: PaidSync
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Website SEO audit
@@ -23,7 +23,7 @@ At the end ask at most one question: for the fact that would make the new words 
 
 ## Steps
 
-1. **Open the pages** as `references/reading-search-data.md` says, and the site's robots.txt. Write down for each: the day, and whether the source or only readable text came back.
+1. **Open the pages** yourself, one after the other in this chat, as `references/reading-search-data.md` says, and the site's robots.txt. Write down for each: the day, and whether the source or only readable text came back.
 2. **Name the search.** For each page, one line: what would a buyer type to find exactly this? Take it from the page's own words. If the page does not let you tell, that is a finding.
 3. **Look for these, in this order:**
 
@@ -64,11 +64,13 @@ Speed and how the page looks on a phone cannot be measured by reading. Name the 
 6. **When to look again**: the day of the change, and a few weeks later. Google says that changes take from hours to several months to show, and that not every change shows.
 7. **Next step**: one line in the first person.
 
+**Asked for a file:** save all seven parts in it. Then write the answer itself: the file's name, part 1 in full, the first three rows of part 2 in a line each, what you could not see, and the next step.
+
 Nothing worth fixing: say so in the first sentence, give parts 4 to 6 and stop.
 
 ## Rules
 
-- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, never a line that says it comes next.
+- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, also after a file was saved, never a line that says it comes next.
 - No marks, no points, no percentages for "SEO health". Google publishes none.
 - No promise of a place, of clicks or of a date. Google says that nobody can guarantee a first place.
 - Five pages are not the site. Say "on the pages I opened".

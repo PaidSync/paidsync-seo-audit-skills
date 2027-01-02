@@ -4,7 +4,7 @@ description: "Content brief for one page that should be found on Google: what it
 license: MIT
 metadata:
   author: PaidSync
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Page brief
@@ -48,7 +48,7 @@ The whole brief fits on two printed pages. For a small page, make it shorter.
 
 ## Rules
 
-- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, never a line that says it comes next.
+- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, also after a file was saved, never a line that says it comes next.
 - No invented fact, number, customer or quote. A gap is a gap.
 - Write for the buyer, not for a robot. The main search stands where a person would say it, and nowhere by force.
 - Somebody who wants many near-equal pages, such as one for every town: Google names near-equal pages for towns that lead to one page as abuse. A town gets a page when there is something true to say about it.

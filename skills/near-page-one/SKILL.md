@@ -4,7 +4,7 @@ description: "Finds the Google searches where your site stands at place 4 to 20,
 license: MIT
 metadata:
   author: PaidSync
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Near page one
@@ -58,7 +58,7 @@ Nothing between 4 and 20 worth the work: say so first, give parts 4 and 5 and st
 
 ## Rules
 
-- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, never a line that says it comes next.
+- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, also after a file was saved, never a line that says it comes next.
 - Every number comes from code over the file or from the tool. None from reading by eye.
 - No promise of a place. Adding a piece makes the page better for the reader; Google decides the rest.
 - The limits here (100 impressions, 30 clicks, places 4 to 20) are this skill's working guide, not Google's.

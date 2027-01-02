@@ -4,7 +4,7 @@ description: "Can ChatGPT, Claude and Google's AI answers read and quote your pa
 license: MIT
 metadata:
   author: PaidSync
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # AI answers check
@@ -71,7 +71,7 @@ Doors open and nothing to improve: say so first, give parts 2, 5 and 6 and stop.
 
 ## Rules
 
-- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, never a line that says it comes next.
+- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, also after a file was saved, never a line that says it comes next.
 - No visibility score, no promise of a mention. Google and OpenAI both say that being shown is not guaranteed.
 - One answer seen in one chat is not a measurement. Do not ask an assistant and count that.
 - "Not seen" is not "missing". A robot that is not named follows `User-agent: *`.

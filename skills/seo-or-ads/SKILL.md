@@ -4,7 +4,7 @@ description: "SEO or Google Ads, search by search: which searches to buy, which 
 license: MIT
 metadata:
   author: PaidSync
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # SEO or ads
@@ -68,7 +68,7 @@ Nothing to move: say so first, give parts 2 and 5 and stop.
 
 ## Rules
 
-- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, never a line that says it comes next.
+- Do the reading yourself, without helper agents, and finish in the same turn: the finished answer is the last thing you write, also after a file was saved, never a line that says it comes next.
 - Ads do not lift the free place and a pause does not lower it. Google says that money for ads has no effect on the free results.
 - Never add up free clicks times a click price and call it waste.
 - No promise of savings. A pause is a test until the count says otherwise.
